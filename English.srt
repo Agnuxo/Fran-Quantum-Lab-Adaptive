@@ -1,0 +1,246 @@
+1
+00:00:00,850 --> 00:00:04,701
+Imagine a pond, just after the last ripple
+has disappeared.
+
+2
+00:00:04,701 --> 00:00:07,442
+Could you tell where the stone had fallen?
+
+3
+00:00:08,342 --> 00:00:12,995
+Now imagine that every passing wave leaves a
+tiny change in the way
+
+4
+00:00:12,995 --> 00:00:18,411
+the next wave travels. A second ripple might
+reveal something about the first.
+
+5
+00:00:19,311 --> 00:00:24,172
+That's the question behind Fran Quantum Lab.
+In this experiment,
+
+6
+00:00:24,172 --> 00:00:26,678
+the pond is a mathematical model,
+
+7
+00:00:26,678 --> 00:00:30,703
+built inside Blender by Francisco Angulo de
+Lafuente.
+
+8
+00:00:31,253 --> 00:00:34,374
+Look closely at one of these thirty-six
+sites.
+
+9
+00:00:34,374 --> 00:00:39,530
+The coloured discs represent three
+frequencies, each with two polarisations.
+
+10
+00:00:39,530 --> 00:00:42,176
+Their area shows the power of the wave.
+
+11
+00:00:42,726 --> 00:00:45,514
+The little white hand records its phase.
+
+12
+00:00:45,514 --> 00:00:48,441
+Two waves can have exactly the same power,
+
+13
+00:00:48,441 --> 00:00:51,857
+yet their hands can point in opposite
+directions.
+
+14
+00:00:52,407 --> 00:00:57,539
+Now watch the connections. As neighbouring
+waves interact, the links change.
+
+15
+00:00:57,539 --> 00:01:01,388
+Each line can store a magnitude, and an
+angle of its own.
+
+16
+00:01:01,938 --> 00:01:05,719
+We send in a pair of signals. Reverse the
+second one,
+
+17
+00:01:05,719 --> 00:01:08,786
+and we change the message from zero to one.
+
+18
+00:01:09,336 --> 00:01:13,936
+Then comes the crucial step. We clear every
+wave in the network.
+
+19
+00:01:13,936 --> 00:01:18,104
+All two hundred and sixteen field amplitudes
+are now zero.
+
+20
+00:01:19,004 --> 00:01:23,211
+For four units of simulated time, the links
+fade in the dark.
+
+21
+00:01:23,211 --> 00:01:27,004
+Then we send in a fresh signal. The probe is
+identical,
+
+22
+00:01:27,004 --> 00:01:29,073
+whichever message came before.
+
+23
+00:01:29,623 --> 00:01:33,687
+To see the difference, we need a second
+network. In this copy,
+
+24
+00:01:33,687 --> 00:01:37,227
+we erase the links as well. Subtract the two
+readings,
+
+25
+00:01:37,227 --> 00:01:38,669
+and a pattern emerges.
+
+26
+00:01:39,569 --> 00:01:43,253
+Each column represents a slightly different
+experiment.
+
+27
+00:01:43,253 --> 00:01:47,942
+The two dots come from opposite messages.
+With the original threshold,
+
+28
+00:01:47,942 --> 00:01:50,086
+both dots fall on the same side.
+
+29
+00:01:50,636 --> 00:01:52,995
+We can allow for the time that's passed.
+
+30
+00:01:52,995 --> 00:01:56,238
+Move the threshold according to the decay of
+the links,
+
+31
+00:01:56,238 --> 00:01:57,889
+and the two groups separate.
+
+32
+00:01:58,439 --> 00:02:04,332
+Across sixty-four new pairs, the detector
+read all one hundred and twenty-eight
+messages
+
+33
+00:02:04,332 --> 00:02:07,613
+correctly. But what part did phase actually
+play?
+
+34
+00:02:08,513 --> 00:02:13,379
+To find out, we exchanged the angles stored
+in the links between opposite
+
+35
+00:02:13,379 --> 00:02:16,513
+histories. We left each link's magnitude
+alone.
+
+36
+00:02:17,063 --> 00:02:20,013
+Every decision followed the donated phase.
+
+37
+00:02:20,013 --> 00:02:26,407
+Repeating the operation with each network's
+own angles left the original answers
+unchanged.
+
+38
+00:02:26,957 --> 00:02:31,183
+And yet, a simpler model, storing magnitude
+alone, also passed.
+
+39
+00:02:31,183 --> 00:02:36,685
+Phase can steer this readout. The experiment
+doesn't show that phase is essential.
+
+40
+00:02:37,235 --> 00:02:40,823
+Wait twice as long, and something else
+becomes clear.
+
+41
+00:02:40,823 --> 00:02:42,854
+The answers are still correct,
+
+42
+00:02:42,854 --> 00:02:47,389
+but the gap is now too small to meet our
+original reliability test.
+
+43
+00:02:48,289 --> 00:02:52,169
+Could the network use a previous answer in a
+calculation?
+
+44
+00:02:52,169 --> 00:02:56,388
+We asked it to keep track of whether a
+stream contained an odd
+
+45
+00:02:56,388 --> 00:02:57,953
+or even number of ones.
+
+46
+00:02:58,503 --> 00:03:03,191
+With the links intact, it got all thirty-two
+steps right. Erase them,
+
+47
+00:03:03,191 --> 00:03:08,082
+and only sixteen were correct. A small test,
+with a striking difference.
+
+48
+00:03:08,632 --> 00:03:12,281
+This is a classical simulation. A clock, a
+reference,
+
+49
+00:03:12,281 --> 00:03:15,103
+and a digital controller all play a part.
+
+50
+00:03:15,103 --> 00:03:19,853
+Whether a physical device could do the same
+remains an open question.
+
+51
+00:03:20,753 --> 00:03:24,594
+The code and measurements are open. Change a
+single link,
+
+52
+00:03:24,594 --> 00:03:28,839
+run the experiment again, and see what the
+next wave remembers.

@@ -1,0 +1,23 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Fran Quantum Lab · Adaptive Canvas",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Francisco",
+      "familyName": "Angulo de Lafuente",
+      "@id": "https://orcid.org/0009-0001-1634-7063"
+    }
+  ],
+  "codeRepository": "https://github.com/Agnuxo/Fran-Quantum-Lab-Adaptive",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "version": "5.0.0",
+  "datePublished": "2026-12-12",
+  "programmingLanguage": [
+    "Python",
+    "JavaScript"
+  ],
+  "runtimePlatform": "Blender 4.5.14 LTS",
+  "description": "Classical wave memory on editable Blender mesh attributes. Paired experiments, phase interventions, logic and measured controls."
+}

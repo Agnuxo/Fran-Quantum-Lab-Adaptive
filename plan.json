@@ -1,0 +1,53 @@
+{
+  "id": "QLC5-PAIRED-01",
+  "author": "Francisco Angulo de Lafuente",
+  "created": "2026-12-12",
+  "scope": "Internal prospective computational test. Historical detector archive and development runs predate this freeze.",
+  "initial_scene": "scenes/Adaptive.blend",
+  "known_seed_pilot": [
+    12851
+  ],
+  "training": [
+    520100,
+    520115
+  ],
+  "test": [
+    520200,
+    520263
+  ],
+  "logic": [
+    520300,
+    520331
+  ],
+  "adder": [
+    520400,
+    520401
+  ],
+  "scaling": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "dt": 0.05,
+  "prime": 8,
+  "probe": 4,
+  "delay": 4,
+  "stress": 8,
+  "model": "Original 6 x 6, 3 bands, 2 polarizations. All intervals are inclusive. Paired input words 0 and 2. Equal input drives across arms. PCG64 perturbations per detector protocol.",
+  "perturbations": {
+    "amplitude": 0.06,
+    "phase_radians": 0.1,
+    "detuning": 0.025,
+    "coupling_scale": 0.04,
+    "calibration_seed": 24186
+  },
+  "primary": "For each adaptive arm separately, require 128/128 correct at d=4 and minimum signed distance strictly greater than 5% of the historical training gap. Compare historical fixed and T(2)*exp(-(d-2)/2) time-aware thresholds on identical data. No retuning. 64 matched clusters. D2 is a control and d8 is secondary. Report negatives.",
+  "phase": "Swap phase between opposite histories at d=4 per link if both magnitudes exceed 1e-10. Sham uses own phase. Require 128/128 donor decisions above the original phase guard and all sham recipients above guard for strong transfer. Also record continuous change and scrambled phase under equal random rotation per pair. A partial response does not establish full transfer.",
+  "controls": "Two separate erased lanes per history. Maximum absolute power contrast at static d4 and at cleared vs erased <= 1e-12. Stored magnitudes in exchange unchanged to 1e-12. Check all 216 power channels. No division by a vanishing control.",
+  "learning": "Separate 16 training pairs. Ridge penalty 0.01, unpenalized intercept, features = 24 downstream total retained minus erased powers divided by 1e-4. Score > 0 predicts 1. Test 64 new pairs, report % and pairs completely correct against static. Require at least 60/64 complete pairs and strictly more than static for delayed-bit utility in this distribution only.",
+  "logic_accept": "Independent 32 seeds x 4 words per gate and arm. Frozen detector at time 8. Require 128/128 and worst signed distance above 5% of historic gap. Full adder on phase arm, all 8 inputs x 2 seeds, sum and carry correct in every case. The controller handles register addressing, thresholding and re-encoding.",
+  "numeric": "Absolute errors. Per-step conservative norm drift and cumulative balance below 1e-10, unit disk with 1e-10 allowance. Mesh write error below 2e-13. Single vs batch and cross-platform detectors within 2e-11. Compare steps at dt,dt/2,dt/4 with error ratio 3 to 5 on a driven phase example. Controls are engineering tolerances for dual-float mesh and complex128 arithmetic. They are much smaller than the detector guards. No physical noise model.",
+  "scaling_test": "Timings for 4,6,8,10. Use median of three CPU runs of 40 steps from same bounded drive. Check balance. No scale extrapolation. Compare with a separately timed static arm. Record drive work and leaked power in model units.",
+  "scope_limits": "External clock, exact reset, known probe and virtual matched reference. No physical device or autonomous memory claim. Freeze before paired outcomes. Any change to thresholds or seeds requires a new recorded test."
+}

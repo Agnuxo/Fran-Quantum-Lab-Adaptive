@@ -1,0 +1,2 @@
+# Keep measured inputs byte-identical across checkouts.
+* -text

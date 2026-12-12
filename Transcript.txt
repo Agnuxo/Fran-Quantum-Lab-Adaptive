@@ -1,0 +1,21 @@
+Imagine a pond, just after the last ripple has disappeared. Could you tell where the stone had fallen?
+Now imagine that every passing wave leaves a tiny change in the way the next wave travels. A second ripple might reveal something about the first.
+That's the question behind Fran Quantum Lab. In this experiment, the pond is a mathematical model, built inside Blender by Francisco Angulo de Lafuente.
+Look closely at one of these thirty-six sites. The coloured discs represent three frequencies, each with two polarisations. Their area shows the power of the wave.
+The little white hand records its phase. Two waves can have exactly the same power, yet their hands can point in opposite directions.
+Now watch the connections. As neighbouring waves interact, the links change. Each line can store a magnitude, and an angle of its own.
+We send in a pair of signals. Reverse the second one, and we change the message from zero to one.
+Then comes the crucial step. We clear every wave in the network. All two hundred and sixteen field amplitudes are now zero.
+For four units of simulated time, the links fade in the dark. Then we send in a fresh signal. The probe is identical, whichever message came before.
+To see the difference, we need a second network. In this copy, we erase the links as well. Subtract the two readings, and a pattern emerges.
+Each column represents a slightly different experiment. The two dots come from opposite messages. With the original threshold, both dots fall on the same side.
+We can allow for the time that's passed. Move the threshold according to the decay of the links, and the two groups separate.
+Across sixty-four new pairs, the detector read all one hundred and twenty-eight messages correctly. But what part did phase actually play?
+To find out, we exchanged the angles stored in the links between opposite histories. We left each link's magnitude alone.
+Every decision followed the donated phase. Repeating the operation with each network's own angles left the original answers unchanged.
+And yet, a simpler model, storing magnitude alone, also passed. Phase can steer this readout. The experiment doesn't show that phase is essential.
+Wait twice as long, and something else becomes clear. The answers are still correct, but the gap is now too small to meet our original reliability test.
+Could the network use a previous answer in a calculation? We asked it to keep track of whether a stream contained an odd or even number of ones.
+With the links intact, it got all thirty-two steps right. Erase them, and only sixteen were correct. A small test, with a striking difference.
+This is a classical simulation. A clock, a reference, and a digital controller all play a part. Whether a physical device could do the same remains an open question.
+The code and measurements are open. Change a single link, run the experiment again, and see what the next wave remembers.
