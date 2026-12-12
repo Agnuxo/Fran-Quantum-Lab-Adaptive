@@ -1,0 +1,110 @@
+{
+  "author": "Francisco Angulo de Lafuente",
+  "gates": {
+    "static": {
+      "XOR": {
+        "encoding": "phase",
+        "time": 8.0,
+        "node": 22,
+        "channel": 3,
+        "threshold": 0.0005155754891918203,
+        "polarity": -1,
+        "training_gap": 0.0006916227365351932
+      },
+      "NAND": {
+        "encoding": "presence",
+        "time": 8.0,
+        "node": 17,
+        "channel": 5,
+        "threshold": 0.0008020996792619198,
+        "polarity": -1,
+        "training_gap": 0.0006138259516281396
+      },
+      "AND": {
+        "encoding": "presence",
+        "time": 8.0,
+        "node": 17,
+        "channel": 5,
+        "threshold": 0.0008020996792619198,
+        "polarity": 1,
+        "training_gap": 0.0006138259516281396
+      }
+    },
+    "magnitude": {
+      "XOR": {
+        "encoding": "phase",
+        "time": 8.0,
+        "node": 34,
+        "channel": 5,
+        "threshold": 0.0006234460288541047,
+        "polarity": 1,
+        "training_gap": 0.0009043250563627008
+      },
+      "NAND": {
+        "encoding": "presence",
+        "time": 8.0,
+        "node": 17,
+        "channel": 5,
+        "threshold": 0.0009784840473940726,
+        "polarity": -1,
+        "training_gap": 0.0007528862629756671
+      },
+      "AND": {
+        "encoding": "presence",
+        "time": 8.0,
+        "node": 17,
+        "channel": 5,
+        "threshold": 0.0009784840473940726,
+        "polarity": 1,
+        "training_gap": 0.0007528862629756671
+      }
+    },
+    "phase": {
+      "XOR": {
+        "encoding": "phase",
+        "time": 8.0,
+        "node": 34,
+        "channel": 5,
+        "threshold": 0.0004674459207384591,
+        "polarity": 1,
+        "training_gap": 0.0007393387648510665
+      },
+      "NAND": {
+        "encoding": "presence",
+        "time": 8.0,
+        "node": 17,
+        "channel": 5,
+        "threshold": 0.0008351669220017536,
+        "polarity": -1,
+        "training_gap": 0.0005711010218891911
+      },
+      "AND": {
+        "encoding": "presence",
+        "time": 8.0,
+        "node": 17,
+        "channel": 5,
+        "threshold": 0.0008351669220017536,
+        "polarity": 1,
+        "training_gap": 0.0005711010218891911
+      }
+    }
+  },
+  "detectors": {
+    "magnitude": {
+      "site": 2,
+      "channel": 4,
+      "threshold": 4.356704568336735e-05,
+      "guard": 1.847918760578308e-06
+    },
+    "phase": {
+      "site": 8,
+      "channel": 4,
+      "threshold": -5.833149313764401e-05,
+      "guard": 2.9951689053324667e-06
+    }
+  },
+  "sources": {
+    "detector": "cc82e9b840b4caaa7042393c26d1c4732687bd23fbca7cf8e5ea259b407e5428",
+    "reference-memory": "a3a441ba4a5e5aa81f79149280b6f6ed2ce668bd07802350656463814cb62f9c"
+  }
+}
