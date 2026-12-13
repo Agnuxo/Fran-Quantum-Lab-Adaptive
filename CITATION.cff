@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 type: software
 message: "Please cite Francisco Angulo de Lafuente and the release used."
-title: "Fran Quantum Lab 5.0 — Adaptive Canvas"
+title: "Quantum-Blender-lab"
 authors:
   - family-names: "Angulo de Lafuente"
     given-names: "Francisco"
     orcid: "https://orcid.org/0009-0001-1634-7063"
-version: "5.0.0"
-date-released: "2026-12-12"
+version: "5.0.1"
+date-released: "2026-12-13"
 license: MIT
 abstract: "Editable classical field propagation and adaptive edge memory in Blender, with frozen paired readout tests, phase interventions, logic programs and independent numerical checks."
 keywords:

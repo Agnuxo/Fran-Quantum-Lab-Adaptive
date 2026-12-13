@@ -1,0 +1,293 @@
+{
+  "package": "Quantum-Blender-lab-5.0.1.zip",
+  "sha256": "5b90910d0bdcf9a576fda12a4992d887e465ed565febd118e2704efd9380a8dd",
+  "blender": "4.5.14 LTS",
+  "network_enabled": false,
+  "cases": {
+    "bit_0": {
+      "delta": -9.953222942979227e-06,
+      "threshold": -2.1458957098172302e-05,
+      "prediction": 0,
+      "distance": 1.1505734155193075e-05,
+      "guard": 2.9951689053324667e-06,
+      "power": 0.0027205193126293515,
+      "reference": 0.0027304725355723307,
+      "sensor": 52,
+      "delay": 4.0
+    },
+    "bit_1": {
+      "delta": -3.773001557763481e-05,
+      "threshold": -2.1458957098172302e-05,
+      "prediction": 1,
+      "distance": 1.6271058479462508e-05,
+      "guard": 2.9951689053324667e-06,
+      "power": 0.002692742519994696,
+      "reference": 0.0027304725355723307,
+      "sensor": 52,
+      "delay": 4.0
+    },
+    "manual": {
+      "delta": -3.773001557763481e-05,
+      "threshold": -2.1458957098172302e-05,
+      "prediction": 1,
+      "distance": 1.6271058479462508e-05,
+      "guard": 2.9951689053324667e-06,
+      "power": 0.002692742519994696,
+      "reference": 0.0027304725355723307,
+      "sensor": 52,
+      "delay": 4.0
+    },
+    "swap": {
+      "delta": -5.027338001425356e-06,
+      "threshold": -2.1458957098172302e-05,
+      "prediction": 0,
+      "distance": 1.6431619096746947e-05,
+      "guard": 2.9951689053324667e-06,
+      "power": 0.0027254451975709053,
+      "reference": 0.0027304725355723307,
+      "sensor": 52,
+      "delay": 4.0
+    },
+    "sham": {
+      "delta": -3.773001557763481e-05,
+      "threshold": -2.1458957098172302e-05,
+      "prediction": 1,
+      "distance": 1.6271058479462508e-05,
+      "guard": 2.9951689053324667e-06,
+      "power": 0.002692742519994696,
+      "reference": 0.0027304725355723307,
+      "sensor": 52,
+      "delay": 4.0
+    },
+    "erase": {
+      "delta": 0.0,
+      "threshold": -2.1458957098172302e-05,
+      "prediction": 0,
+      "distance": 2.1458957098172302e-05,
+      "guard": 2.9951689053324667e-06,
+      "power": 0.0027304725355723307,
+      "reference": 0.0027304725355723307,
+      "sensor": 52,
+      "delay": 4.0
+    },
+    "delay_8": {
+      "delta": -5.093374154956001e-06,
+      "threshold": -2.904154036843469e-06,
+      "prediction": 1,
+      "distance": 2.1892201181125318e-06,
+      "guard": 2.9951689053324667e-06,
+      "power": 0.0027253791614173747,
+      "reference": 0.0027304725355723307,
+      "sensor": 52,
+      "delay": 8.0
+    },
+    "learned_0": {
+      "seed": 520200,
+      "prediction": 0,
+      "score": -0.9349636508384256
+    },
+    "learned_1": {
+      "seed": 520200,
+      "prediction": 1,
+      "score": 0.9400126400212234
+    }
+  },
+  "tests": [
+    "Isolated installation and panel",
+    "Installed files identical to archive",
+    "Default objects and original scene preserved",
+    "Duplicate lab rejected",
+    "Mesh topology",
+    "Default settings",
+    "Default read 0",
+    "Default read 1",
+    "Early probe rejected",
+    "Dark field with retained links",
+    "Manual and single-button results agree",
+    "Swap preserves link magnitudes within 1e-7",
+    "Control SWAP",
+    "Control SHAM",
+    "Erase clears both arrays",
+    "Control ERASE",
+    "12 gate rows and 8 full-adder rows",
+    "Complete CSV linked to JSON by SHA-256",
+    "All 1092 exported complex values and squared magnitudes agree",
+    "Export refuses overwrite",
+    "Advance blocked during dark interval",
+    "Stale dark state rejected before probe",
+    "Fresh delay 8 read uses its calibrated threshold",
+    "Readout requires training",
+    "Fitted readout on bit 0",
+    "Fitted readout on bit 1",
+    "Readout rejects incompatible delay",
+    "5.0.0 Dark scene",
+    "5.0.0 Logic scene",
+    "5.0.0 Adaptive scene",
+    "Empty scene reused",
+    "Disable removes properties"
+  ],
+  "source_files": {
+    "mesh.py": "f8f856f657447b319648c2fd8173570e7a1155d69defbaae8e7a94f8c89c7c51",
+    "learning.py": "ad30c0265485d442d1301af527dabd3bec6f3a25874aae0337be39b884bdfe22",
+    "protocol.py": "1980f7c3b378b107383ba80f2ff459af4b93f98016c3332ba101a93f911ea504",
+    "display.py": "65c070cbe4f74de6255e338207598a73236e71214b9108c3abe4e3b0552ccab9",
+    "calibration.json": "474352497db614bc0e281b4a8fb9e6773a8282751cb7c92d6c33ee058e1f1960"
+  },
+  "settings": {
+    "seed": 12851,
+    "mode": "phase",
+    "delay": 4.0,
+    "offset": 0.0,
+    "channel": 4
+  },
+  "dark": {
+    "nonzero_fields": 0,
+    "nonzero_links": 660
+  },
+  "max_link_magnitude_change_swap": 1.249000902703301e-16,
+  "logic": [
+    [
+      "AND",
+      0,
+      0,
+      0
+    ],
+    [
+      "XOR",
+      0,
+      0,
+      0
+    ],
+    [
+      "NAND",
+      0,
+      0,
+      1
+    ],
+    [
+      "adder",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "adder",
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      "AND",
+      0,
+      1,
+      0
+    ],
+    [
+      "XOR",
+      0,
+      1,
+      1
+    ],
+    [
+      "NAND",
+      0,
+      1,
+      1
+    ],
+    [
+      "adder",
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      "adder",
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      "AND",
+      1,
+      0,
+      0
+    ],
+    [
+      "XOR",
+      1,
+      0,
+      1
+    ],
+    [
+      "NAND",
+      1,
+      0,
+      1
+    ],
+    [
+      "adder",
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      "adder",
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      "AND",
+      1,
+      1,
+      1
+    ],
+    [
+      "XOR",
+      1,
+      1,
+      0
+    ],
+    [
+      "NAND",
+      1,
+      1,
+      0
+    ],
+    [
+      "adder",
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      "adder",
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "export_rows": 1092,
+  "compatibility": {
+    "Dark": "PROBE",
+    "Logic": "PROGRAM",
+    "Adaptive": "RUN"
+  },
+  "status": "PASS"
+}

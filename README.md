@@ -1,6 +1,45 @@
+[![Quantum-Blender-lab · The field goes dark and link memory survives in the classical simulation.](Quantum-Blender-lab.gif)](Quantum-Blender-lab.jpg)
+
+# Quantum-Blender-lab
+
+**Can an editable mesh remember a wave?** Write a bit, clear all 216 field amplitudes and send a fresh probe. The links keep a trace. Change just their phases and see which bit comes back.
+
+**[Download the Blender add-on](https://github.com/Agnuxo/Fran-Quantum-Lab-Adaptive/raw/refs/heads/main/Quantum-Blender-lab-5.0.1.zip)** · [Illustrated guide, source and tests](https://github.com/Agnuxo/Fran-Quantum-Lab-Adaptive/raw/refs/heads/main/Quantum-Blender-lab-5.0.1-Guide.zip) · [Watch the English film · 3:32](https://youtu.be/NVo4gdWRJKI) · [Study](Report.pdf)
+
+**Francisco Angulo de Lafuente** · [ORCID 0009-0001-1634-7063](https://orcid.org/0009-0001-1634-7063) · [MIT](LICENSE) · 5.0.1 · 13 December 2026
+
+## Your first experiment
+
+1. **Install.** Keep **Quantum-Blender-lab-5.0.1.zip** compressed. Disable earlier editions of Adaptive Canvas. In Blender 4.5 LTS, open **Edit → Preferences → Add-ons**, choose **Install from Disk** from the menu and enable **Quantum-Blender-lab**.
+2. **Build.** Open a new General file in Object Mode. In the 3D Viewport press **N** and choose **Quantum Lab → Adaptive Canvas → Create lab in new scene**. An empty scene offers **Build 6 x 6 canvas**. Setup creates geometry and a camera, then changes viewport and lab render settings. Save a working copy first. Use one lab per file.
+3. **Test.** Keep Phase links, seed 12851, dark time 4 and phase shift 0. Enable **Write bit 1**. Choose **Write → Dark reset → Probe current memory**. The result should be **Bit 1**.
+4. **Change one variable.** Repeat **Write → Dark reset**. Choose **Swap phase** before probing. The detector now reads the donor bit, **0**. Start over with **Sham** instead of **Swap phase** to recover **1**. The single-button sequence starts with a new write, so use the individual controls here.
+
+| Write a bit | Clear the field | Read bit 1 |
+|---|---|---|
+| [![The six modes at each site and the stored link pattern.](01-Write.jpg)](01-Write.jpg) | [![Zero field amplitudes with nonzero memory.](02-Dark-reset.jpg)](02-Dark-reset.jpg) | [![Probe power compared with a matched erased reference.](03-Probe.jpg)](03-Probe.jpg) |
+
+| Exchange phases and read bit 0 | Run the full adder with all three inputs set to 1 |
+|---|---|
+| [![Donor bit zero after a phase swap.](04-Phase-swap.jpg)](04-Phase-swap.jpg) | [![The sum and carry are both one.](05-Adder.jpg)](05-Adder.jpg) |
+
+### What changed in 5.0.1
+
+The [updated interface](Interface-5.0.1.py) creates a separate scene when objects are present, guards against duplicate labs and shows the most recent bit in the panel. After a dark reset, Advance is disabled to keep the detector threshold consistent with the chosen delay. Set Dark time before repeating Write and Dark reset. The five [core files](qlc5/) match [5.0.0](https://github.com/Agnuxo/Fran-Quantum-Lab-Adaptive/releases/tag/v5.0.0) byte for byte. The original film uses the earlier research title **Fran Quantum Lab · Adaptive Canvas** and the **QLC 5** tab. In the new add-on the tab is **Quantum Lab**.
+
+**[32 internal checks](Tests-5.0.1.json)** passed in Blender 4.5.14 LTS on Windows. The tests include all 12 gate cases, all eight full-adder inputs, three earlier scenes and all 1,092 exported CSV values against their JSON snapshot. The guide contains the test runner, source code, render gallery and instructions. Unzip the guide and open **Start-Here.html**. The simulation runs locally on CPU. It models classical waves in dimensionless units. Hardware performance and quantum advantage have not been established.
+
+If this work helps your project, please include a visible credit to **Francisco Angulo de Lafuente · Quantum-Blender-lab 5.0.1 (2026) · ORCID 0009-0001-1634-7063**. This request is voluntary. Retain the copyright and permission notice in copies or substantial portions under the MIT license.
+
+---
+
+## Research archive · Version 5.0.0
+
+The following study, installation steps and figures document the [original release](https://github.com/Agnuxo/Fran-Quantum-Lab-Adaptive/releases/tag/v5.0.0). Use the instructions above for 5.0.1.
+
 ![Fran Quantum Lab. Adaptive Canvas. A classical wave memory in Blender.](Canvas.gif)
 
-# Fran Quantum Lab · Adaptive Canvas
+## Fran Quantum Lab · Adaptive Canvas
 
 **Can a network remember a wave after every field amplitude has been set to zero?**
 
@@ -20,7 +59,7 @@ This Blender experiment stores a trace in the connections between sites. Write t
 
 *What the Wave Remembers* follows the write, reset and read cycle through the measured trials. Diagrams explain the mechanism. The scatter plots use the individual detector readings. The film uses synthetic British English narration from [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), voice George, and an original instrumental score. The Blender renders show a classical simulation. No quantum hardware was involved.
 
-## Try it in Blender
+## Try version 5.0.0 in Blender
 
 1. Download and extract **Adaptive-Canvas-5.0.0.zip**. Leave the smaller **QLC5-Add-on.zip** inside it compressed. Start with **START-HERE.html** for the offline guide and interactive results.
 2. In Blender 4.5.14 LTS, open **Edit → Preferences → Add-ons → Install from Disk**. Select the add-on ZIP and enable **Fran Quantum Lab | Adaptive Canvas**.
